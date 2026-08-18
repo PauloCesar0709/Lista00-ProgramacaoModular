@@ -6,4 +6,13 @@ public class Functions {
 
         return n * fatorial(n-1);
     }
+
+    public static boolean existe(int[] vetor, int tamanho, int valor) {
+        for (int i = 0; i < tamanho; i++) {
+            if (vetor[i] == valor) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
